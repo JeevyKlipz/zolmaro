@@ -1,0 +1,22 @@
+{
+  "id": "./",
+  "name": "Zolmaro",
+  "short_name": "Zolmaro",
+  "start_url": "./",
+  "scope": "./",
+  "background_color": "#050505",
+  "theme_color": "#050505",
+  "display": "standalone",
+  "icons": [
+    {
+      "src": "icon192.png",
+      "type": "image/png",
+      "sizes": "192x192"
+    },
+    {
+      "src": "icon512.png",
+      "type": "image/png",
+      "sizes": "512x512"
+    }
+  ]
+}
