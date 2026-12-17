@@ -1,5 +1,5 @@
 const cacheName =
-    "zolmaro-" + encodeURIComponent(self.registration.scope) + "-3e078051b14e59e2",
+    "zolmaro-" + encodeURIComponent(self.registration.scope) + "-2d8eb22c564d389e",
   assets = ["./account-deletion.html","./app.css","./app.js","./chunk-SQE76S5B.js","./dm-sans-latin-wght-normal-X7UMQEPN.woff2","./icon180.png","./icon192.png","./icon512.png","./index.html","./manifest.webmanifest","./maplibre-gl-5ZMQH3QL.js","./mark.svg","./NOTICES.txt","./privacy.html","./requests.js","./rider.css","./terms.html","./assets/bike_style_cargo.jpg","./assets/bike_style_commuter.jpg","./assets/bike_style_dirt_emoto.jpg","./assets/bike_style_emtb.jpg","./assets/bike_style_fat_tire.jpg","./assets/bike_style_folding.jpg","./assets/bike_style_scrambler.jpg","./assets/bike_style_trike.jpg","./assets/club_coast.webp"];
 self.addEventListener("install", (e) =>
   e.waitUntil(caches.open(cacheName).then((c) => c.addAll(assets))),
