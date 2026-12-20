@@ -78,3 +78,106 @@
 #app .energy .readouts>div{padding-inline:clamp(6px,3vw,18px)}
 #app .buildTools button{background:var(--raised)}
 #app .bikeForm .primary{background:var(--gold)}
+.segments{display:flex;border-radius:32px;background:var(--card);padding:5px;flex:1;min-width:0}
+.segments button,.filters button{font-size:13px;font-weight:500;border-radius:28px;padding:7px 4px;min-width:0;flex:1;white-space:nowrap;color:var(--muted)}
+.segments button[aria-pressed=true],.filters button[aria-pressed=true]{background:color-mix(in srgb,var(--gold) 17%,var(--card));color:var(--gold);font-weight:650;box-shadow:none}
+#app .topline{gap:10px}
+.cockpit .status{font-size:12px;max-width:40%;background:var(--card);border-radius:25px;padding:12px;display:flex;align-items:center;justify-content:center;min-height:44px}
+#app .cockpit .rideTray{margin:0 0 8px;padding:16px}
+.cockpit .cluster{position:relative}
+.closed{position:absolute;top:0;z-index:1;background:var(--bg);color:var(--gold)}
+.cockpit .metrics>div{border:0}
+.cockpit .rideTray .metrics{margin:0 0 5px}
+.cockpit .metrics small:first-child{color:var(--muted);font-weight:500}
+.cockpit .rideTray .metrics strong{font-size:clamp(16px,5vw,22px)}
+.cockpit .instrumentRow{display:flex;justify-content:space-between;align-items:center;font-variant-numeric:tabular-nums;border-top:1px solid var(--line);margin-block:7px;font-size:14px}
+.instrumentRow button{border-radius:26px;background:var(--bg);color:var(--gold);font-size:12px;padding:6px 13px}
+.instrumentRow svg{width:15px}
+#app.jeevy .rideBar .primary,#app.jeevy .clubTitle .primary{background:var(--text);color:var(--bg)}
+#app .rideBar button{border-radius:18px}
+#app .rideTray .hint{display:none}
+#app .rideTray:has(.rideBar button+button) .hint{display:block;margin-top:6px}
+#app .driveSearch .routePick{width:auto;gap:6px;border-radius:0 22px 22px 0;padding-right:14px;padding-left:14px;border-left:1px solid var(--line);font-size:13px}
+.driveSearch input{min-width:0;flex:1}
+.routePick svg{width:18px}
+.mapOptions{color:var(--text);background:var(--card);width:min(100%,540px);margin:auto auto 0;border:0;border-radius:30px 30px 0 0;padding:24px 22px max(26px,env(safe-area-inset-bottom))}
+.mapOptions::backdrop{background:#0009}
+.mapOptions>button{width:100%;justify-content:space-between;min-height:52px}
+.mapOptions .row button{color:var(--gold)}
+#app .rangeBadge{font-size:12px;border:0;box-shadow:none;background:color-mix(in srgb,var(--bg) 87%,transparent)}
+#app .mapTools{background:color-mix(in srgb,var(--bg) 88%,transparent)}
+#app .mapTools button{min-height:50px;width:50px}
+#app .profile,#app .club{padding-top:12px}
+.club .crewCover{margin-top:14px}
+#app .club .crewCover>img{height:clamp(242px,32dvh,338px)}
+.crewPick{position:absolute;left:14px;top:14px;color:white;background:#121212c9;border-radius:26px;font-size:13px}
+.crewPick svg{width:17px}
+#app .club .clubTitle{padding:55px 16px 18px;background:linear-gradient(transparent,#080808da 67%)}
+.clubTitle .riderLine{padding:0;margin-bottom:16px;gap:12px}
+.clubTitle .riderLine img{width:61px;height:61px;object-fit:contain;border-radius:17px;background:#303030}
+.clubTitle .riderLine h2{font-size:18px;color:white;letter-spacing:-.03em}
+.clubTitle .riderLine small{color:#eee}
+#app .clubTitle .primary{width:100%;min-height:50px;border-radius:17px}
+.filters{display:flex;gap:7px;margin:14px 0}
+#app .club .composeRide{margin:0 0 16px;padding:14px;display:grid;grid-template-columns:auto 1fr;gap:10px;align-items:center}
+.composeRide .riderLine{grid-column:1;grid-row:1;border:0;margin:0;padding:0}
+.composeRide .riderLine div,.composeRide>.row{display:none}
+.composeRide .riderLine img{width:44px;height:44px;background:var(--raised)}
+.composeRide .crewDraft{margin:0;grid-column:2;grid-row:1;min-height:50px;height:52px;border-radius:28px;font-size:16px;padding:13px;line-height:22px}
+.composeRide .crewDraft:focus,.composeRide .crewDraft:not(:placeholder-shown){height:110px;border-radius:18px}
+.composeRide .draftTools,.composeRide>.primary,.composeRide>small{grid-column:1/-1;margin:0}
+.composeRide>small:empty{display:none}
+#app .profile .segments+.panel{margin-top:14px}
+.editRider{border-radius:26px;background:var(--raised);color:var(--gold);margin-top:12px}
+.safety{margin:22px 0}
+.safety .sos{display:flex;width:100%;background:color-mix(in srgb,var(--card) 94%,#d65a47);border:1px solid #ac665f;border-radius:17px;color:#ff9e90;min-height:52px;margin-top:10px}
+.light .safety .sos{color:#982a19}
+.safety .panel .row{gap:10px}
+.safety .panel .row:last-child{border-top:1px solid var(--line);padding-top:15px}
+.safety textarea{width:100%;display:block;background:var(--bg);border-radius:12px;min-height:88px;padding:12px;margin-top:10px}
+.safety .panel small{text-align:right}
+.centered{text-align:center;overflow-wrap:anywhere}
+.centered>svg{width:54px;height:54px;color:var(--gold);margin:12px}
+@container (height < 560px){#app .cockpit .rideTray{margin:0;padding:8px 10px}.instrumentRow{margin:0!important}#app .rideTray .hint{display:none!important}.cockpit{row-gap:4px;padding-top:4px}.segments{padding:3px}}
+@container (height < 445px){.cockpit .instrumentRow{display:none}.cockpit .cluster .closed{font-size:10px}.cockpit .rideTray .metrics strong{line-height:1.2}}
+@media(max-width:355px){.segments button,.filters button{font-size:11px}.filters{gap:3px}.cockpit .status{padding:7px;font-size:11px}.safety .panel .row{flex-wrap:wrap}.driveSearch{gap:5px}#app .driveSearch .routePick{padding-inline:7px}.clubTitle .riderLine img{width:45px;height:45px}.clubTitle .riderLine h2{font-size:16px}}
+
+.cockpit .status svg{width:17px;height:17px;flex:none}
+.cockpit .rideBar .rideIcon{width:50px;min-width:44px;padding:0;border-radius:50%;min-height:50px}
+#app .rideBar .rideIcon svg{width:21px;display:block}
+#app .rideBar .primary{min-height:50px}
+#app .rideBar button{white-space:nowrap}
+.cockpit .dial .digits{font-weight:550}
+.cockpit .dial .unit{font-size:23px;fill:var(--text)}
+.cockpit .dial>svg>path:first-of-type{opacity:.42}
+#app .cockpit .speedTrack{background:var(--line);left:14px;right:14px;top:10px}
+.cockpit .rideTray .metrics{padding-top:7px}
+#app .monogram{display:grid;place-items:center;color:var(--gold);background:var(--raised);width:44px;height:44px;border-radius:50%}
+#app .draftNote{font-size:13px;color:var(--muted)}
+#app .safety .panel{background:var(--card)}
+#app .profile>.segments+.panel{background:radial-gradient(ellipse at top left,color-mix(in srgb,var(--gold) 17%,var(--card)),var(--card) 78%)}
+#app .profile .identity>div:first-child{border:none;background:var(--raised);color:var(--gold)}
+#app .crewCover>.clubTitle .riderLine small{color:white}
+#app .club .filters button{padding-inline:5px}
+#app .crewCover .clubTitle{background:linear-gradient(transparent,#080808eb 52%)}
+#app .driveSearch{padding-block:2px}
+#app .mapTools button+button:before{display:none}
+@media(max-width:365px){.cockpit .status svg{display:none}.rideBar{gap:5px}.rideBar .primary{padding:6px}.rideBar .primary svg{display:none}#app .rideBar .rideIcon{width:44px;min-height:44px}}
+@container (height < 445px){.cockpit .rideTray .metrics{padding-top:1px}.rideBar{gap:4px}.rideBar .primary svg{display:none}.cockpit .status{padding:5px}}
+
+#app .unitSettings{padding:10px 15px}
+#app .unitSettings .measure{margin:0}
+#app .safety .panel{margin-block:12px}
+#app .editRider{margin-bottom:4px}
+#app .rideTray:not(:has(.rideBar .primary + button:not(.rideIcon))) .hint{display:none}
+@media(max-width:305px) and (orientation:portrait) and (min-height:650px){
+#app .navpage .shortcuts{grid-template-columns:repeat(2,minmax(0,1fr));gap:4px}
+#app .shortcuts button:first-child{padding-inline:0;gap:4px;font-size:13px}
+#app .shortcuts button svg{display:none}
+#app .shortcuts button[aria-label] svg{display:block}
+}
+@media(max-width:540px) and (max-height:649px) and (orientation:portrait){
+#app .navpage .map{min-height:260px}
+#app .mapTools button{min-height:44px}
+#app .mapTools{bottom:10px}
+}
