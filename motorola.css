@@ -1,0 +1,68 @@
+@font-face{font-family:DM;src:url("./assets/hanken_grotesk.ttf") format("truetype");font-weight:100 900;font-display:swap}
+#app header{border:0}
+#app .brand{font-size:13px;letter-spacing:.22em}
+#app .chip{border:none;background:var(--card);border-radius:40px}
+#app .chip svg{display:none}
+#app.jeevy{--bg:#000;--card:#161616;--raised:#35312c}
+#app nav{background:var(--card);border:0;border-radius:26px;box-shadow:0 5px 18px #0002;padding:6px}
+#app nav button[aria-current]{box-shadow:none;border-radius:20px}
+#app :is(.panel,.showroom,.rideTray){border:none;box-shadow:none;border-radius:24px}
+#app .showroom{background:transparent;overflow:visible}
+#app .stage{background:var(--raised);border-radius:24px;padding:0 0 18px;color:var(--text);overflow:hidden}
+.stage img{mask-image:none;aspect-ratio:2.15;max-height:285px;padding:14px 12px 0}
+.stage :is(.stageTop,h2,.browse button){color:inherit}
+.stage .stageTop{padding:0 18px;min-height:36px}
+.stage h2{font-size:22px}
+#app .energy{background:var(--card);margin-top:100px;border-radius:22px;padding:18px;position:relative}
+.energy .readouts{position:absolute;inset:-88px 0 auto;display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:0}
+.energy .readouts>div{background:var(--card);border-radius:19px;display:flex;flex-direction:column-reverse;align-items:flex-start;justify-content:center;min-height:76px;padding:10px;text-align:left;font-size:12px}
+.energy .readouts strong{font-size:clamp(16px,4.9vw,24px);margin:0 0 4px;font-weight:550;letter-spacing:-.03em}
+.energy .cells{mask-image:repeating-linear-gradient(90deg,black 0 3.6%,transparent 3.6% 4%);height:9px}
+.paint{display:grid;grid-template-columns:repeat(7,1fr);padding:10px 0}
+.paint button{padding:0;min-width:0;background:none;border:none;box-shadow:none}
+.paint span{display:block;width:min(7vw,35px);aspect-ratio:1;border-radius:50%;margin:auto}
+.paint [aria-pressed=true] span{outline:2px solid var(--text);outline-offset:3px}
+#app .clubTitle{position:absolute;inset:auto 0 0;color:white;background:linear-gradient(transparent,#000e);padding:58px 20px 36px}
+#app .clubTitle h1{position:static;background:none;padding:0}
+.clubTitle small{color:white}
+.profile .panel:first-of-type{background:radial-gradient(ellipse at top left,color-mix(in srgb,var(--gold) 20%,var(--card)),var(--card) 72%)}
+#app .driveSearch,#app .mapTools,#app .shortcuts>div{border:none;border-radius:24px;background:color-mix(in srgb,var(--card) 94%,transparent);backdrop-filter:blur(16px)}
+#app .driveDock{background:transparent;border:0;box-shadow:none}
+@media(orientation:portrait) and (min-height:650px){
+#app .navpage{position:relative}
+#app .map{height:100%;flex:1}
+#app .driveDock{position:absolute;inset:12px 12px 32px;padding:0;pointer-events:none;margin:0;display:flex;flex-direction:column;justify-content:space-between;z-index:4}
+.driveDock>*{pointer-events:auto}
+#app .rangeBadge{top:84px;left:12px}
+#app .mapTools{bottom:116px}
+#app .shortcuts{gap:8px}
+#app .shortcuts>div{padding-inline:8px}
+#app .shortcuts>div:before{display:none}
+#app .driveDock:has(.editPlace){inset:auto 8px 16px;background:var(--card);pointer-events:auto;padding:14px}
+}
+@media(max-height:600px){#app nav{padding:2px}}
+
+@media(orientation:portrait) and (min-height:650px){
+#app .map .maplibregl-ctrl-bottom-left{bottom:112px}
+#app .maplibregl-ctrl-attrib{max-width:calc(100vw - 104px)}
+}
+.chargeControl{display:flex;align-items:center;justify-content:space-between;gap:6px;margin-top:12px}
+.energy .chargeControl label{margin:0}
+.chargeControl button{color:var(--gold);background:none;border:0;padding-inline:8px}
+@media(max-width:355px){.paint{grid-template-columns:repeat(4,1fr)}.energy .readouts>div{padding-inline:6px}}
+@media(orientation:portrait) and (min-height:650px){
+#app .map .maplibregl-ctrl-bottom-left{left:auto;right:14px;bottom:104px}
+#app .map .maplibregl-ctrl-attrib{margin:0;float:right}
+#app .mapTools{bottom:156px}
+}
+@media(min-height:720px) and (orientation:portrait){#app .cockpit .rideTray{margin:0 12px 8px}}
+.buildTools{display:flex;gap:10px;margin-top:12px}
+.buildTools button{flex:1;min-height:50px;padding:8px;border:0;background:var(--card);border-radius:17px}
+.bikeForm{background:var(--card);border-radius:22px;padding:18px;margin-top:12px}
+.bikeForm label{display:grid;gap:6px;margin-block:16px;font-size:14px}
+.bikeForm input{border:1px solid var(--muted);background:var(--bg);color:var(--text);padding:10px;font-size:16px;border-radius:12px;width:100%;min-height:46px}
+.bikeForm .buildTools button:first-child{background:var(--raised)}
+@media(prefers-reduced-motion:no-preference){
+.brand img{animation:ignite .48s ease-out}
+@keyframes ignite{from{opacity:.4;transform:translateX(-4px)}to{opacity:1;transform:none}}
+}
